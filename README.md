@@ -1,10 +1,5 @@
 <h1 align="center">Hello!, I'm Saiful Alam</h1>
 <h3 align="center">A passionate Software developer from India</h3>
-<img 
-  src="https://user70185.na.imgto.link/public/20261208/507e0ca1bf5b24b32b92ef12-github-banner.avif" 
-  alt="Saiful Alam - Software Designer & WebDev" 
-  style="width: 100%; height: auto; display: block;"
->
 
 <img align= "right" alt="coding" width="380" src="https://user70185.na.imgto.link/public/20261208/bda21a953df8f0b49a97882a-gemini-generated-image-2in2p12in2p12in2.avif">
 
