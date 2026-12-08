@@ -2,7 +2,6 @@
 <h3 align="center">A passionate Software developer from India</h3>
 
 - 🌱 I’m currently learning **Frameworks, courses etc.**
-
 - 📫 How to reach me **sahhh70099@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
