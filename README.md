@@ -6,8 +6,6 @@
   style="width: 100%; height: auto; display: block;"
 >
 
-<img align= "right" alt="coding" width="380" src="https://user70185.na.imgto.link/public/20261208/bda21a953df8f0b49a97882a-gemini-generated-image-2in2p12in2p12in2.avif">
-
 - 🌱 I’m currently learning **Frameworks, courses etc.**
 - 📫 How to reach me **sahhh70099@gmail.com**
 
