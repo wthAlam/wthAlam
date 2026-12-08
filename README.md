@@ -1,1 +1,1 @@
-![snake](https://raw.githubusercontent.com/wthAlam)
+![snake](https://raw.githubusercontent.com/wthAlam/wthAlam/output/snake-purple.svg)
