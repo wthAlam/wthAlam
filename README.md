@@ -1,5 +1,5 @@
 <h1 align="center">Hello!, I'm Saiful Alam</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<h3 align="center">A Passionate Computer Science Studint from India</h3>
 <img 
   src="https://user70185.na.imgto.link/public/20261208/3f719a374ab2e1e1e7c451aa-github-banner.avif" 
   alt="Saiful Alam - Software Designer & WebDev" 
